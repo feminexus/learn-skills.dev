@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-22T10:46:34Z",
+  "updatedAt": "2026-11-29T11:30:14Z",
   "sourceUpdatedAt": "2026-07-30T07:09:36.998Z",
   "providerId": "mixed",
   "count": 103007,
@@ -110318,7 +110318,7 @@
       "skillId": "openclaw-mission-control",
       "title": "openclaw-mission-control",
       "link": "https://github.com/0xindiebruh/openclaw-mission-control-skill",
-      "installsAllTime": 0,
+      "installsAllTime": 371,
       "firstSeenAt": "2026-02-11T07:20:33.786Z",
       "description": "data/skills-md/0xindiebruh/openclaw-mission-control-skill/openclaw-mission-control/description_en.txt",
       "skillMdPath": "data/skills-md/0xindiebruh/openclaw-mission-control-skill/openclaw-mission-control/SKILL.md"
@@ -148118,7 +148118,7 @@
       "skillId": "kling-3-prompting",
       "title": "kling-3-prompting",
       "link": "https://github.com/aedev-tools/kling-3-prompting-skill",
-      "installsAllTime": 0,
+      "installsAllTime": 655,
       "firstSeenAt": "2026-02-11T07:20:33.786Z",
       "description": "data/skills-md/aedev-tools/kling-3-prompting-skill/kling-3-prompting/description_en.txt",
       "skillMdPath": "data/skills-md/aedev-tools/kling-3-prompting-skill/kling-3-prompting/SKILL.md"
@@ -150746,7 +150746,7 @@
       "skillId": "boss-job-search",
       "title": "boss-job-search",
       "link": "https://github.com/agentbay-ai/agentbay-skills",
-      "installsAllTime": 0,
+      "installsAllTime": 368,
       "firstSeenAt": "2026-02-11T07:20:33.786Z",
       "description": "data/skills-md/agentbay-ai/agentbay-skills/boss-job-search/description_en.txt",
       "skillMdPath": "data/skills-md/agentbay-ai/agentbay-skills/boss-job-search/SKILL.md"

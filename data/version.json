@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-22T10:46:42Z",
+  "updatedAt": "2026-11-29T11:30:23Z",
   "skillsUpdatedAt": "2026-07-30T07:09:36.998Z",
-  "primaryIndexUpdatedAt": "2026-11-22T10:46:34Z",
-  "searchIndexUpdatedAt": "2026-11-22T10:46:42Z",
+  "primaryIndexUpdatedAt": "2026-11-29T11:30:14Z",
+  "searchIndexUpdatedAt": "2026-11-29T11:30:23Z",
   "feedUpdatedAt": "2026-07-30T07:09:36.998Z",
   "categoryIndexUpdatedAt": "2026-07-30T10:20:42Z",
   "firstSeenUpdatedAt": "2026-07-30T10:20:05.375Z",
@@ -16,27 +16,27 @@
     },
     "primaryIndex": {
       "path": "data/skills_index.json",
-      "updatedAt": "2026-11-22T10:46:34Z",
-      "bytes": 56841791,
-      "sha256": "9036934e501f34efccf2a0643100b72318c9a2f9e7f7589cde1caa0e4a6e5012"
+      "updatedAt": "2026-11-29T11:30:14Z",
+      "bytes": 56841797,
+      "sha256": "5d6953c354d09ec24ebcf3905350df9c86329f7db7417c16279b28fb8f70eb5b"
     },
     "searchIndex": {
       "path": "data/skills_search_index.json",
-      "updatedAt": "2026-11-22T10:46:42Z",
-      "bytes": 187584629,
-      "sha256": "84fc1d2fe67d0d85bdb43da1a32dff3a208b6e04089ffbfd709f30bbf9e7ea76",
+      "updatedAt": "2026-11-29T11:30:23Z",
+      "bytes": 187584635,
+      "sha256": "cfdd72cca08b4b20d5be9b4aa1d5ae5c87a544a38c43900c86b5c476ec2f186d",
       "parts": [
         {
           "path": "data/skills_search_index.json",
-          "updatedAt": "2026-11-22T10:46:42Z",
-          "bytes": 99999606,
-          "sha256": "04c3bc92582c64cf58d04c7d9c870b1b34a132f4dc9563225c828a1f21dcd218"
+          "updatedAt": "2026-11-29T11:30:23Z",
+          "bytes": 99999612,
+          "sha256": "4810f409db418eba719477516f944b32e3ae8919232880f384140048a43b6fc7"
         },
         {
           "path": "data/skills_search_index2.json",
-          "updatedAt": "2026-11-22T10:46:42Z",
+          "updatedAt": "2026-11-29T11:30:23Z",
           "bytes": 87585023,
-          "sha256": "41fde878a522c96ccf176cf001930b758796dc6b5fb504b5af58617bced1aec4"
+          "sha256": "2fd961ae3c6a906cd909f1e28a5b89276cfca17cd6a9014e1930e32dd1f4ee3f"
         }
       ]
     },
