@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-29T11:30:23Z",
+  "updatedAt": "2026-12-06T11:24:14Z",
   "skillsUpdatedAt": "2026-07-30T07:09:36.998Z",
-  "primaryIndexUpdatedAt": "2026-11-29T11:30:14Z",
-  "searchIndexUpdatedAt": "2026-11-29T11:30:23Z",
+  "primaryIndexUpdatedAt": "2026-12-06T11:24:06Z",
+  "searchIndexUpdatedAt": "2026-12-06T11:24:14Z",
   "feedUpdatedAt": "2026-07-30T07:09:36.998Z",
   "categoryIndexUpdatedAt": "2026-07-30T10:20:42Z",
   "firstSeenUpdatedAt": "2026-07-30T10:20:05.375Z",
@@ -16,27 +16,27 @@
     },
     "primaryIndex": {
       "path": "data/skills_index.json",
-      "updatedAt": "2026-11-29T11:30:14Z",
-      "bytes": 56841797,
-      "sha256": "5d6953c354d09ec24ebcf3905350df9c86329f7db7417c16279b28fb8f70eb5b"
+      "updatedAt": "2026-12-06T11:24:06Z",
+      "bytes": 56841803,
+      "sha256": "881985f73f4385b4098e6e74db5ce21a2d058e541a70d730a349187a777a600f"
     },
     "searchIndex": {
       "path": "data/skills_search_index.json",
-      "updatedAt": "2026-11-29T11:30:23Z",
-      "bytes": 187584635,
-      "sha256": "cfdd72cca08b4b20d5be9b4aa1d5ae5c87a544a38c43900c86b5c476ec2f186d",
+      "updatedAt": "2026-12-06T11:24:14Z",
+      "bytes": 187584641,
+      "sha256": "3328494b4b91240cf8f6d676d8e1983fdd7e0b873b7477d898d015828aa8544e",
       "parts": [
         {
           "path": "data/skills_search_index.json",
-          "updatedAt": "2026-11-29T11:30:23Z",
+          "updatedAt": "2026-12-06T11:24:14Z",
           "bytes": 99999612,
-          "sha256": "4810f409db418eba719477516f944b32e3ae8919232880f384140048a43b6fc7"
+          "sha256": "8949c3f1cbf6cf71ecbef14c4747f15277b3357ed20494786e30f73625bcd4de"
         },
         {
           "path": "data/skills_search_index2.json",
-          "updatedAt": "2026-11-29T11:30:23Z",
-          "bytes": 87585023,
-          "sha256": "2fd961ae3c6a906cd909f1e28a5b89276cfca17cd6a9014e1930e32dd1f4ee3f"
+          "updatedAt": "2026-12-06T11:24:14Z",
+          "bytes": 87585029,
+          "sha256": "5a1efb20636f87793d3bc9a4123c5b3536aad9cf6fe22e04ea99ae5220222d09"
         }
       ]
     },

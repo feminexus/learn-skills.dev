@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T11:30:14Z",
+  "updatedAt": "2026-12-06T11:24:06Z",
   "sourceUpdatedAt": "2026-07-30T07:09:36.998Z",
   "providerId": "mixed",
   "count": 103007,
@@ -431990,7 +431990,7 @@
       "skillId": "cross-platform-app-development-skill",
       "title": "Cross-Platform App Development Skill",
       "link": "https://github.com/fal3/claude-skills-collection",
-      "installsAllTime": 0,
+      "installsAllTime": 3,
       "firstSeenAt": "2026-02-26T17:21:04.583Z",
       "description": "data/skills-md/fal3/claude-skills-collection/cross-platform-app-development-skill/description_en.txt",
       "skillMdPath": "data/skills-md/fal3/claude-skills-collection/cross-platform-app-development-skill/SKILL.md"
@@ -432002,7 +432002,7 @@
       "skillId": "ios-accessibility-skill",
       "title": "iOS Accessibility Skill",
       "link": "https://github.com/fal3/claude-skills-collection",
-      "installsAllTime": 0,
+      "installsAllTime": 4,
       "firstSeenAt": "2026-02-26T17:21:04.583Z",
       "description": "data/skills-md/fal3/claude-skills-collection/ios-accessibility-skill/description_en.txt",
       "skillMdPath": "data/skills-md/fal3/claude-skills-collection/ios-accessibility-skill/SKILL.md"
@@ -432014,7 +432014,7 @@
       "skillId": "ios-animation-graphics-skill",
       "title": "iOS Animation Graphics Skill",
       "link": "https://github.com/fal3/claude-skills-collection",
-      "installsAllTime": 0,
+      "installsAllTime": 4,
       "firstSeenAt": "2026-02-26T17:21:04.583Z",
       "description": "data/skills-md/fal3/claude-skills-collection/ios-animation-graphics-skill/description_en.txt",
       "skillMdPath": "data/skills-md/fal3/claude-skills-collection/ios-animation-graphics-skill/SKILL.md"
@@ -432026,7 +432026,7 @@
       "skillId": "memory-leak-diagnosis-skill",
       "title": "Memory Leak Diagnosis Skill",
       "link": "https://github.com/fal3/claude-skills-collection",
-      "installsAllTime": 0,
+      "installsAllTime": 3,
       "firstSeenAt": "2026-02-26T17:21:04.583Z",
       "description": "data/skills-md/fal3/claude-skills-collection/memory-leak-diagnosis-skill/description_en.txt",
       "skillMdPath": "data/skills-md/fal3/claude-skills-collection/memory-leak-diagnosis-skill/SKILL.md"
@@ -432050,7 +432050,7 @@
       "skillId": "swift-performance-optimization-skill",
       "title": "Swift Performance Optimization Skill",
       "link": "https://github.com/fal3/claude-skills-collection",
-      "installsAllTime": 0,
+      "installsAllTime": 3,
       "firstSeenAt": "2026-02-26T17:21:04.583Z",
       "description": "data/skills-md/fal3/claude-skills-collection/swift-performance-optimization-skill/description_en.txt",
       "skillMdPath": "data/skills-md/fal3/claude-skills-collection/swift-performance-optimization-skill/SKILL.md"
@@ -432062,7 +432062,7 @@
       "skillId": "swift-unit-testing-skill",
       "title": "Swift Unit Testing Skill",
       "link": "https://github.com/fal3/claude-skills-collection",
-      "installsAllTime": 0,
+      "installsAllTime": 3,
       "firstSeenAt": "2026-02-26T17:21:04.583Z",
       "description": "data/skills-md/fal3/claude-skills-collection/swift-unit-testing-skill/description_en.txt",
       "skillMdPath": "data/skills-md/fal3/claude-skills-collection/swift-unit-testing-skill/SKILL.md"
@@ -432074,7 +432074,7 @@
       "skillId": "swiftui-programming-skill",
       "title": "SwiftUI Programming Skill",
       "link": "https://github.com/fal3/claude-skills-collection",
-      "installsAllTime": 0,
+      "installsAllTime": 3,
       "firstSeenAt": "2026-02-26T17:21:04.583Z",
       "description": "data/skills-md/fal3/claude-skills-collection/swiftui-programming-skill/description_en.txt",
       "skillMdPath": "data/skills-md/fal3/claude-skills-collection/swiftui-programming-skill/SKILL.md"
@@ -1161098,7 +1161098,7 @@
       "skillId": "vibe-check",
       "title": "vibe-check",
       "link": "https://github.com/vibiumdev/vibium",
-      "installsAllTime": 0,
+      "installsAllTime": 823,
       "firstSeenAt": "2026-02-10T07:27:43.031Z",
       "description": "data/skills-md/vibiumdev/vibium/vibe-check/description_en.txt",
       "skillMdPath": "data/skills-md/vibiumdev/vibium/vibe-check/SKILL.md"
@@ -1212734,7 +1212734,7 @@
       "skillId": "supabase-audit-auth-config",
       "title": "supabase-audit-auth-config",
       "link": "https://github.com/yoanbernabeu/supabase-pentest-skills",
-      "installsAllTime": 0,
+      "installsAllTime": 622,
       "firstSeenAt": "2026-02-10T07:27:43.031Z",
       "description": "data/skills-md/yoanbernabeu/supabase-pentest-skills/supabase-audit-auth-config/description_en.txt",
       "skillMdPath": "data/skills-md/yoanbernabeu/supabase-pentest-skills/supabase-audit-auth-config/SKILL.md"
@@ -1212986,7 +1212986,7 @@
       "skillId": "supabase-pentest",
       "title": "supabase-pentest",
       "link": "https://github.com/yoanbernabeu/supabase-pentest-skills",
-      "installsAllTime": 0,
+      "installsAllTime": 772,
       "firstSeenAt": "2026-02-10T07:27:43.031Z",
       "description": "data/skills-md/yoanbernabeu/supabase-pentest-skills/supabase-pentest/description_en.txt",
       "skillMdPath": "data/skills-md/yoanbernabeu/supabase-pentest-skills/supabase-pentest/SKILL.md"
