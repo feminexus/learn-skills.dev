@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T11:24:06Z",
+  "updatedAt": "2026-12-13T17:03:27Z",
   "sourceUpdatedAt": "2026-07-30T07:09:36.998Z",
   "providerId": "mixed",
   "count": 103007,
@@ -634346,7 +634346,7 @@
       "skillId": "kernel-cli",
       "title": "kernel-cli",
       "link": "https://github.com/kernel/skills",
-      "installsAllTime": 0,
+      "installsAllTime": 541,
       "firstSeenAt": "2026-02-10T07:27:43.031Z",
       "description": "data/skills-md/kernel/skills/kernel-cli/description_en.txt",
       "skillMdPath": "data/skills-md/kernel/skills/kernel-cli/SKILL.md"
@@ -651002,7 +651002,7 @@
       "skillId": "svg-art",
       "title": "svg-art",
       "link": "https://github.com/kv0906/cc-skills",
-      "installsAllTime": 0,
+      "installsAllTime": 612,
       "firstSeenAt": "2026-02-10T07:27:43.031Z",
       "description": "data/skills-md/kv0906/cc-skills/svg-art/description_en.txt",
       "skillMdPath": "data/skills-md/kv0906/cc-skills/svg-art/SKILL.md"
@@ -973958,7 +973958,7 @@
       "skillId": "shaping",
       "title": "shaping",
       "link": "https://github.com/rjs/shaping-skills",
-      "installsAllTime": 0,
+      "installsAllTime": 763,
       "firstSeenAt": "2026-02-10T07:27:43.031Z",
       "description": "data/skills-md/rjs/shaping-skills/shaping/description_en.txt",
       "skillMdPath": "data/skills-md/rjs/shaping-skills/shaping/SKILL.md"
@@ -981746,7 +981746,7 @@
       "skillId": "x-research",
       "title": "x-research",
       "link": "https://github.com/rohunvora/x-research-skill",
-      "installsAllTime": 0,
+      "installsAllTime": 365,
       "firstSeenAt": "2026-02-10T07:27:43.031Z",
       "description": "data/skills-md/rohunvora/x-research-skill/x-research/description_en.txt",
       "skillMdPath": "data/skills-md/rohunvora/x-research-skill/x-research/SKILL.md"
@@ -1027106,7 +1027106,7 @@
       "skillId": "figma-automation",
       "title": "figma-automation",
       "link": "https://github.com/sickn33/antigravity-awesome-skills",
-      "installsAllTime": 0,
+      "installsAllTime": 216,
       "firstSeenAt": "2026-02-10T07:27:43.031Z",
       "description": "data/skills-md/sickn33/antigravity-awesome-skills/figma-automation/description_en.txt",
       "skillMdPath": "data/skills-md/sickn33/antigravity-awesome-skills/figma-automation/SKILL.md"
@@ -1028018,7 +1028018,7 @@
       "skillId": "googlesheets-automation",
       "title": "googlesheets-automation",
       "link": "https://github.com/sickn33/antigravity-awesome-skills",
-      "installsAllTime": 0,
+      "installsAllTime": 210,
       "firstSeenAt": "2026-02-10T07:27:43.031Z",
       "description": "data/skills-md/sickn33/antigravity-awesome-skills/googlesheets-automation/description_en.txt",
       "skillMdPath": "data/skills-md/sickn33/antigravity-awesome-skills/googlesheets-automation/SKILL.md"
@@ -1033898,7 +1033898,7 @@
       "skillId": "supabase-automation",
       "title": "supabase-automation",
       "link": "https://github.com/sickn33/antigravity-awesome-skills",
-      "installsAllTime": 0,
+      "installsAllTime": 268,
       "firstSeenAt": "2026-02-10T07:27:43.031Z",
       "description": "data/skills-md/sickn33/antigravity-awesome-skills/supabase-automation/description_en.txt",
       "skillMdPath": "data/skills-md/sickn33/antigravity-awesome-skills/supabase-automation/SKILL.md"
@@ -1034510,7 +1034510,7 @@
       "skillId": "tiktok-automation",
       "title": "tiktok-automation",
       "link": "https://github.com/sickn33/antigravity-awesome-skills",
-      "installsAllTime": 0,
+      "installsAllTime": 642,
       "firstSeenAt": "2026-02-10T07:27:43.031Z",
       "description": "data/skills-md/sickn33/antigravity-awesome-skills/tiktok-automation/description_en.txt",
       "skillMdPath": "data/skills-md/sickn33/antigravity-awesome-skills/tiktok-automation/SKILL.md"
@@ -1035650,7 +1035650,7 @@
       "skillId": "youtube-automation",
       "title": "youtube-automation",
       "link": "https://github.com/sickn33/antigravity-awesome-skills",
-      "installsAllTime": 0,
+      "installsAllTime": 285,
       "firstSeenAt": "2026-02-10T07:27:43.031Z",
       "description": "data/skills-md/sickn33/antigravity-awesome-skills/youtube-automation/description_en.txt",
       "skillMdPath": "data/skills-md/sickn33/antigravity-awesome-skills/youtube-automation/SKILL.md"
@@ -1138418,7 +1138418,7 @@
       "skillId": "truto-link-sdk",
       "title": "Truto Link SDK",
       "link": "https://github.com/trutohq/truto-skills",
-      "installsAllTime": 0,
+      "installsAllTime": 1,
       "firstSeenAt": "2026-04-22T03:44:31.917Z",
       "description": "data/skills-md/trutohq/truto-skills/truto-link-sdk/description_en.txt",
       "skillMdPath": "data/skills-md/trutohq/truto-skills/truto-link-sdk/SKILL.md"
@@ -1157054,7 +1157054,7 @@
       "skillId": "json-render-remotion",
       "title": "json-render-remotion",
       "link": "https://github.com/vercel-labs/json-render",
-      "installsAllTime": 0,
+      "installsAllTime": 153,
       "firstSeenAt": "2026-02-10T07:27:43.031Z",
       "description": "data/skills-md/vercel-labs/json-render/json-render-remotion/description_en.txt",
       "skillMdPath": "data/skills-md/vercel-labs/json-render/json-render-remotion/SKILL.md"

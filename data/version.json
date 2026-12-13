@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-06T11:24:14Z",
+  "updatedAt": "2026-12-13T17:03:35Z",
   "skillsUpdatedAt": "2026-07-30T07:09:36.998Z",
-  "primaryIndexUpdatedAt": "2026-12-06T11:24:06Z",
-  "searchIndexUpdatedAt": "2026-12-06T11:24:14Z",
+  "primaryIndexUpdatedAt": "2026-12-13T17:03:27Z",
+  "searchIndexUpdatedAt": "2026-12-13T17:03:35Z",
   "feedUpdatedAt": "2026-07-30T07:09:36.998Z",
   "categoryIndexUpdatedAt": "2026-07-30T10:20:42Z",
   "firstSeenUpdatedAt": "2026-07-30T10:20:05.375Z",
@@ -16,27 +16,27 @@
     },
     "primaryIndex": {
       "path": "data/skills_index.json",
-      "updatedAt": "2026-12-06T11:24:06Z",
-      "bytes": 56841803,
-      "sha256": "881985f73f4385b4098e6e74db5ce21a2d058e541a70d730a349187a777a600f"
+      "updatedAt": "2026-12-13T17:03:27Z",
+      "bytes": 56841823,
+      "sha256": "4b8b149a92e9ae02bf4abee31b400a354de9c23c8f146a5b36ad6c9cb285bf48"
     },
     "searchIndex": {
       "path": "data/skills_search_index.json",
-      "updatedAt": "2026-12-06T11:24:14Z",
-      "bytes": 187584641,
-      "sha256": "3328494b4b91240cf8f6d676d8e1983fdd7e0b873b7477d898d015828aa8544e",
+      "updatedAt": "2026-12-13T17:03:35Z",
+      "bytes": 187584661,
+      "sha256": "0ca3afe71a8282d323abd1188917afc9e7f19ec0a5747633e9a854f04695843d",
       "parts": [
         {
           "path": "data/skills_search_index.json",
-          "updatedAt": "2026-12-06T11:24:14Z",
-          "bytes": 99999612,
-          "sha256": "8949c3f1cbf6cf71ecbef14c4747f15277b3357ed20494786e30f73625bcd4de"
+          "updatedAt": "2026-12-13T17:03:35Z",
+          "bytes": 99999616,
+          "sha256": "9b4f832f80020f47430da5ace059810a259df11cd34effa4dc6853f14637389d"
         },
         {
           "path": "data/skills_search_index2.json",
-          "updatedAt": "2026-12-06T11:24:14Z",
-          "bytes": 87585029,
-          "sha256": "5a1efb20636f87793d3bc9a4123c5b3536aad9cf6fe22e04ea99ae5220222d09"
+          "updatedAt": "2026-12-13T17:03:35Z",
+          "bytes": 87585045,
+          "sha256": "fbfbae1a6e505c059abe431d4603db67dbf51ca14b30731c0209a80a189086d7"
         }
       ]
     },
