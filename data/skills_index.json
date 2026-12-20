@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T17:03:27Z",
+  "updatedAt": "2026-12-20T09:03:38Z",
   "sourceUpdatedAt": "2026-07-30T07:09:36.998Z",
   "providerId": "mixed",
   "count": 103007,
@@ -184202,7 +184202,7 @@
       "skillId": "pencil-ui-design",
       "title": "pencil-ui-design",
       "link": "https://github.com/allenai2014/pencil-ui-design",
-      "installsAllTime": 0,
+      "installsAllTime": 193,
       "firstSeenAt": "2026-02-10T07:27:43.031Z",
       "description": "data/skills-md/allenai2014/pencil-ui-design/pencil-ui-design/description_en.txt",
       "skillMdPath": "data/skills-md/allenai2014/pencil-ui-design/pencil-ui-design/SKILL.md"
@@ -300986,7 +300986,7 @@
       "skillId": "weather",
       "title": "weather",
       "link": "https://github.com/chandima/agent-skills",
-      "installsAllTime": 0,
+      "installsAllTime": 186,
       "firstSeenAt": "2026-02-10T07:27:43.031Z",
       "description": "data/skills-md/chandima/agent-skills/weather/description_en.txt",
       "skillMdPath": "data/skills-md/chandima/agent-skills/weather/SKILL.md"
@@ -304730,7 +304730,7 @@
       "skillId": "docx-reader",
       "title": "docx-reader",
       "link": "https://github.com/childbamboo/claude-code-marketplace-sample",
-      "installsAllTime": 0,
+      "installsAllTime": 310,
       "firstSeenAt": "2026-02-10T07:27:43.031Z",
       "description": "data/skills-md/childbamboo/claude-code-marketplace-sample/docx-reader/description_en.txt",
       "skillMdPath": "data/skills-md/childbamboo/claude-code-marketplace-sample/docx-reader/SKILL.md"
@@ -368726,7 +368726,7 @@
       "skillId": "expo-liquid-glass",
       "title": "expo-liquid-glass",
       "link": "https://github.com/devanshudesai/agent-skills",
-      "installsAllTime": 0,
+      "installsAllTime": 537,
       "firstSeenAt": "2026-02-10T07:27:43.031Z",
       "description": "data/skills-md/devanshudesai/agent-skills/expo-liquid-glass/description_en.txt",
       "skillMdPath": "data/skills-md/devanshudesai/agent-skills/expo-liquid-glass/SKILL.md"
@@ -467654,7 +467654,7 @@
       "skillId": "ai-daily",
       "title": "ai-daily",
       "link": "https://github.com/geekjourneyx/mind-skills",
-      "installsAllTime": 0,
+      "installsAllTime": 266,
       "firstSeenAt": "2026-02-10T07:27:43.031Z",
       "description": "data/skills-md/geekjourneyx/mind-skills/ai-daily/description_en.txt",
       "skillMdPath": "data/skills-md/geekjourneyx/mind-skills/ai-daily/SKILL.md"
@@ -530762,7 +530762,7 @@
       "skillId": "connectors-available",
       "title": "connectors-available",
       "link": "https://github.com/hummingbot/skills",
-      "installsAllTime": 0,
+      "installsAllTime": 422,
       "firstSeenAt": "2026-02-10T07:27:43.031Z",
       "description": "data/skills-md/hummingbot/skills/connectors-available/description_en.txt",
       "skillMdPath": "data/skills-md/hummingbot/skills/connectors-available/SKILL.md"
@@ -591926,7 +591926,7 @@
       "skillId": "google-ads",
       "title": "google-ads",
       "link": "https://github.com/jdrhyne/agent-skills",
-      "installsAllTime": 0,
+      "installsAllTime": 336,
       "firstSeenAt": "2026-02-10T07:27:43.031Z",
       "description": "data/skills-md/jdrhyne/agent-skills/google-ads/description_en.txt",
       "skillMdPath": "data/skills-md/jdrhyne/agent-skills/google-ads/SKILL.md"
@@ -594866,7 +594866,7 @@
       "skillId": "readme-generator",
       "title": "readme-generator",
       "link": "https://github.com/jeremylongshore/claude-code-plugins-plus-skills",
-      "installsAllTime": 0,
+      "installsAllTime": 273,
       "firstSeenAt": "2026-02-10T07:27:43.031Z",
       "description": "data/skills-md/jeremylongshore/claude-code-plugins-plus-skills/readme-generator/description_en.txt",
       "skillMdPath": "data/skills-md/jeremylongshore/claude-code-plugins-plus-skills/readme-generator/SKILL.md"
@@ -1157006,7 +1157006,7 @@
       "skillId": "json-render-core",
       "title": "json-render-core",
       "link": "https://github.com/vercel-labs/json-render",
-      "installsAllTime": 0,
+      "installsAllTime": 340,
       "firstSeenAt": "2026-02-09T06:57:50.422Z",
       "description": "data/skills-md/vercel-labs/json-render/json-render-core/description_en.txt",
       "skillMdPath": "data/skills-md/vercel-labs/json-render/json-render-core/SKILL.md"
@@ -1160546,7 +1160546,7 @@
       "skillId": "vibeindex",
       "title": "vibeindex",
       "link": "https://github.com/vibeindex/skills",
-      "installsAllTime": 0,
+      "installsAllTime": 259,
       "firstSeenAt": "2026-02-09T06:57:50.422Z",
       "description": "data/skills-md/vibeindex/skills/vibeindex/description_en.txt",
       "skillMdPath": "data/skills-md/vibeindex/skills/vibeindex/SKILL.md"
